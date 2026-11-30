@@ -1,1 +1,1 @@
-window.SANAD_VERSION = "1.20.4";
+window.SANAD_VERSION = "1.20.5";
