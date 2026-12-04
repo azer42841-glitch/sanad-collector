@@ -1,5 +1,5 @@
 // يُولَّد تلقائياً بواسطة tools/build_collector.py، لا تعدّله يدوياً.
-const CACHE = 'sanad-collector-1.20.8-411ac326';
+const CACHE = 'sanad-collector-1.20.9-2c538cd9';
 const FILES = [
   './',
   'css/app.css',
